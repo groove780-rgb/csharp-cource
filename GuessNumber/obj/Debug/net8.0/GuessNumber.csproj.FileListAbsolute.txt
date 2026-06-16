@@ -1,0 +1,14 @@
+/home/gta/Projects/csharp-course/GuessNumber/bin/Debug/net8.0/GuessNumber
+/home/gta/Projects/csharp-course/GuessNumber/bin/Debug/net8.0/GuessNumber.deps.json
+/home/gta/Projects/csharp-course/GuessNumber/bin/Debug/net8.0/GuessNumber.runtimeconfig.json
+/home/gta/Projects/csharp-course/GuessNumber/bin/Debug/net8.0/GuessNumber.dll
+/home/gta/Projects/csharp-course/GuessNumber/bin/Debug/net8.0/GuessNumber.pdb
+/home/gta/Projects/csharp-course/GuessNumber/obj/Debug/net8.0/GuessNumber.GeneratedMSBuildEditorConfig.editorconfig
+/home/gta/Projects/csharp-course/GuessNumber/obj/Debug/net8.0/GuessNumber.AssemblyInfoInputs.cache
+/home/gta/Projects/csharp-course/GuessNumber/obj/Debug/net8.0/GuessNumber.AssemblyInfo.cs
+/home/gta/Projects/csharp-course/GuessNumber/obj/Debug/net8.0/GuessNumber.csproj.CoreCompileInputs.cache
+/home/gta/Projects/csharp-course/GuessNumber/obj/Debug/net8.0/GuessNumber.dll
+/home/gta/Projects/csharp-course/GuessNumber/obj/Debug/net8.0/refint/GuessNumber.dll
+/home/gta/Projects/csharp-course/GuessNumber/obj/Debug/net8.0/GuessNumber.pdb
+/home/gta/Projects/csharp-course/GuessNumber/obj/Debug/net8.0/GuessNumber.genruntimeconfig.cache
+/home/gta/Projects/csharp-course/GuessNumber/obj/Debug/net8.0/ref/GuessNumber.dll

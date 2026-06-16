@@ -1,0 +1,14 @@
+/home/gta/Projects/csharp-course/ShapeArea/obj/Debug/net8.0/ShapeArea.GeneratedMSBuildEditorConfig.editorconfig
+/home/gta/Projects/csharp-course/ShapeArea/obj/Debug/net8.0/ShapeArea.AssemblyInfoInputs.cache
+/home/gta/Projects/csharp-course/ShapeArea/obj/Debug/net8.0/ShapeArea.AssemblyInfo.cs
+/home/gta/Projects/csharp-course/ShapeArea/obj/Debug/net8.0/ShapeArea.csproj.CoreCompileInputs.cache
+/home/gta/Projects/csharp-course/ShapeArea/bin/Debug/net8.0/ShapeArea
+/home/gta/Projects/csharp-course/ShapeArea/bin/Debug/net8.0/ShapeArea.deps.json
+/home/gta/Projects/csharp-course/ShapeArea/bin/Debug/net8.0/ShapeArea.runtimeconfig.json
+/home/gta/Projects/csharp-course/ShapeArea/bin/Debug/net8.0/ShapeArea.dll
+/home/gta/Projects/csharp-course/ShapeArea/bin/Debug/net8.0/ShapeArea.pdb
+/home/gta/Projects/csharp-course/ShapeArea/obj/Debug/net8.0/ShapeArea.dll
+/home/gta/Projects/csharp-course/ShapeArea/obj/Debug/net8.0/refint/ShapeArea.dll
+/home/gta/Projects/csharp-course/ShapeArea/obj/Debug/net8.0/ShapeArea.pdb
+/home/gta/Projects/csharp-course/ShapeArea/obj/Debug/net8.0/ShapeArea.genruntimeconfig.cache
+/home/gta/Projects/csharp-course/ShapeArea/obj/Debug/net8.0/ref/ShapeArea.dll

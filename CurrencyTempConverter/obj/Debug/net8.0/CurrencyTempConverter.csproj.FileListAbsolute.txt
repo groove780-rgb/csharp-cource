@@ -1,0 +1,14 @@
+/home/gta/Projects/csharp-course/CurrencyTempConverter/obj/Debug/net8.0/CurrencyTempConverter.GeneratedMSBuildEditorConfig.editorconfig
+/home/gta/Projects/csharp-course/CurrencyTempConverter/obj/Debug/net8.0/CurrencyTempConverter.AssemblyInfoInputs.cache
+/home/gta/Projects/csharp-course/CurrencyTempConverter/obj/Debug/net8.0/CurrencyTempConverter.AssemblyInfo.cs
+/home/gta/Projects/csharp-course/CurrencyTempConverter/obj/Debug/net8.0/CurrencyTempConverter.csproj.CoreCompileInputs.cache
+/home/gta/Projects/csharp-course/CurrencyTempConverter/bin/Debug/net8.0/CurrencyTempConverter
+/home/gta/Projects/csharp-course/CurrencyTempConverter/bin/Debug/net8.0/CurrencyTempConverter.deps.json
+/home/gta/Projects/csharp-course/CurrencyTempConverter/bin/Debug/net8.0/CurrencyTempConverter.runtimeconfig.json
+/home/gta/Projects/csharp-course/CurrencyTempConverter/bin/Debug/net8.0/CurrencyTempConverter.dll
+/home/gta/Projects/csharp-course/CurrencyTempConverter/bin/Debug/net8.0/CurrencyTempConverter.pdb
+/home/gta/Projects/csharp-course/CurrencyTempConverter/obj/Debug/net8.0/CurrencyTempConverter.dll
+/home/gta/Projects/csharp-course/CurrencyTempConverter/obj/Debug/net8.0/refint/CurrencyTempConverter.dll
+/home/gta/Projects/csharp-course/CurrencyTempConverter/obj/Debug/net8.0/CurrencyTempConverter.pdb
+/home/gta/Projects/csharp-course/CurrencyTempConverter/obj/Debug/net8.0/CurrencyTempConverter.genruntimeconfig.cache
+/home/gta/Projects/csharp-course/CurrencyTempConverter/obj/Debug/net8.0/ref/CurrencyTempConverter.dll

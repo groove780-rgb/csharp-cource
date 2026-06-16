@@ -1,0 +1,14 @@
+/home/gta/Projects/csharp-course/QuizGame/obj/Debug/net8.0/QuizGame.GeneratedMSBuildEditorConfig.editorconfig
+/home/gta/Projects/csharp-course/QuizGame/obj/Debug/net8.0/QuizGame.AssemblyInfoInputs.cache
+/home/gta/Projects/csharp-course/QuizGame/obj/Debug/net8.0/QuizGame.AssemblyInfo.cs
+/home/gta/Projects/csharp-course/QuizGame/obj/Debug/net8.0/QuizGame.csproj.CoreCompileInputs.cache
+/home/gta/Projects/csharp-course/QuizGame/bin/Debug/net8.0/QuizGame
+/home/gta/Projects/csharp-course/QuizGame/bin/Debug/net8.0/QuizGame.deps.json
+/home/gta/Projects/csharp-course/QuizGame/bin/Debug/net8.0/QuizGame.runtimeconfig.json
+/home/gta/Projects/csharp-course/QuizGame/bin/Debug/net8.0/QuizGame.dll
+/home/gta/Projects/csharp-course/QuizGame/bin/Debug/net8.0/QuizGame.pdb
+/home/gta/Projects/csharp-course/QuizGame/obj/Debug/net8.0/QuizGame.dll
+/home/gta/Projects/csharp-course/QuizGame/obj/Debug/net8.0/refint/QuizGame.dll
+/home/gta/Projects/csharp-course/QuizGame/obj/Debug/net8.0/QuizGame.pdb
+/home/gta/Projects/csharp-course/QuizGame/obj/Debug/net8.0/QuizGame.genruntimeconfig.cache
+/home/gta/Projects/csharp-course/QuizGame/obj/Debug/net8.0/ref/QuizGame.dll

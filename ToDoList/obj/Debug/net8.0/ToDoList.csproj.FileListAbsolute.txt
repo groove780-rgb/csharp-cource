@@ -1,0 +1,14 @@
+/home/gta/Projects/csharp-course/ToDoList/bin/Debug/net8.0/ToDoList
+/home/gta/Projects/csharp-course/ToDoList/bin/Debug/net8.0/ToDoList.deps.json
+/home/gta/Projects/csharp-course/ToDoList/bin/Debug/net8.0/ToDoList.runtimeconfig.json
+/home/gta/Projects/csharp-course/ToDoList/bin/Debug/net8.0/ToDoList.dll
+/home/gta/Projects/csharp-course/ToDoList/bin/Debug/net8.0/ToDoList.pdb
+/home/gta/Projects/csharp-course/ToDoList/obj/Debug/net8.0/ToDoList.GeneratedMSBuildEditorConfig.editorconfig
+/home/gta/Projects/csharp-course/ToDoList/obj/Debug/net8.0/ToDoList.AssemblyInfoInputs.cache
+/home/gta/Projects/csharp-course/ToDoList/obj/Debug/net8.0/ToDoList.AssemblyInfo.cs
+/home/gta/Projects/csharp-course/ToDoList/obj/Debug/net8.0/ToDoList.csproj.CoreCompileInputs.cache
+/home/gta/Projects/csharp-course/ToDoList/obj/Debug/net8.0/ToDoList.dll
+/home/gta/Projects/csharp-course/ToDoList/obj/Debug/net8.0/refint/ToDoList.dll
+/home/gta/Projects/csharp-course/ToDoList/obj/Debug/net8.0/ToDoList.pdb
+/home/gta/Projects/csharp-course/ToDoList/obj/Debug/net8.0/ToDoList.genruntimeconfig.cache
+/home/gta/Projects/csharp-course/ToDoList/obj/Debug/net8.0/ref/ToDoList.dll

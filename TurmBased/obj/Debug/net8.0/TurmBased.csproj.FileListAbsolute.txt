@@ -1,0 +1,14 @@
+/home/gta/Projects/csharp-course/TurmBased/obj/Debug/net8.0/TurmBased.GeneratedMSBuildEditorConfig.editorconfig
+/home/gta/Projects/csharp-course/TurmBased/obj/Debug/net8.0/TurmBased.AssemblyInfoInputs.cache
+/home/gta/Projects/csharp-course/TurmBased/obj/Debug/net8.0/TurmBased.AssemblyInfo.cs
+/home/gta/Projects/csharp-course/TurmBased/obj/Debug/net8.0/TurmBased.csproj.CoreCompileInputs.cache
+/home/gta/Projects/csharp-course/TurmBased/bin/Debug/net8.0/TurmBased
+/home/gta/Projects/csharp-course/TurmBased/bin/Debug/net8.0/TurmBased.deps.json
+/home/gta/Projects/csharp-course/TurmBased/bin/Debug/net8.0/TurmBased.runtimeconfig.json
+/home/gta/Projects/csharp-course/TurmBased/bin/Debug/net8.0/TurmBased.dll
+/home/gta/Projects/csharp-course/TurmBased/bin/Debug/net8.0/TurmBased.pdb
+/home/gta/Projects/csharp-course/TurmBased/obj/Debug/net8.0/TurmBased.dll
+/home/gta/Projects/csharp-course/TurmBased/obj/Debug/net8.0/refint/TurmBased.dll
+/home/gta/Projects/csharp-course/TurmBased/obj/Debug/net8.0/TurmBased.pdb
+/home/gta/Projects/csharp-course/TurmBased/obj/Debug/net8.0/TurmBased.genruntimeconfig.cache
+/home/gta/Projects/csharp-course/TurmBased/obj/Debug/net8.0/ref/TurmBased.dll

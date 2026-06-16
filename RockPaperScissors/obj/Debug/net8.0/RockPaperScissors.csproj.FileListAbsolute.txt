@@ -1,0 +1,14 @@
+/home/gta/Projects/csharp-course/RockPaperScissors/bin/Debug/net8.0/RockPaperScissors
+/home/gta/Projects/csharp-course/RockPaperScissors/bin/Debug/net8.0/RockPaperScissors.deps.json
+/home/gta/Projects/csharp-course/RockPaperScissors/bin/Debug/net8.0/RockPaperScissors.runtimeconfig.json
+/home/gta/Projects/csharp-course/RockPaperScissors/bin/Debug/net8.0/RockPaperScissors.dll
+/home/gta/Projects/csharp-course/RockPaperScissors/bin/Debug/net8.0/RockPaperScissors.pdb
+/home/gta/Projects/csharp-course/RockPaperScissors/obj/Debug/net8.0/RockPaperScissors.GeneratedMSBuildEditorConfig.editorconfig
+/home/gta/Projects/csharp-course/RockPaperScissors/obj/Debug/net8.0/RockPaperScissors.AssemblyInfoInputs.cache
+/home/gta/Projects/csharp-course/RockPaperScissors/obj/Debug/net8.0/RockPaperScissors.AssemblyInfo.cs
+/home/gta/Projects/csharp-course/RockPaperScissors/obj/Debug/net8.0/RockPaperScissors.csproj.CoreCompileInputs.cache
+/home/gta/Projects/csharp-course/RockPaperScissors/obj/Debug/net8.0/RockPaperScissors.dll
+/home/gta/Projects/csharp-course/RockPaperScissors/obj/Debug/net8.0/refint/RockPaperScissors.dll
+/home/gta/Projects/csharp-course/RockPaperScissors/obj/Debug/net8.0/RockPaperScissors.pdb
+/home/gta/Projects/csharp-course/RockPaperScissors/obj/Debug/net8.0/RockPaperScissors.genruntimeconfig.cache
+/home/gta/Projects/csharp-course/RockPaperScissors/obj/Debug/net8.0/ref/RockPaperScissors.dll

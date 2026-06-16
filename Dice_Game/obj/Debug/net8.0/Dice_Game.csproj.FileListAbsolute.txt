@@ -1,0 +1,14 @@
+/home/gta/Projects/csharp-course/Dice_Game/bin/Debug/net8.0/Dice_Game
+/home/gta/Projects/csharp-course/Dice_Game/bin/Debug/net8.0/Dice_Game.deps.json
+/home/gta/Projects/csharp-course/Dice_Game/bin/Debug/net8.0/Dice_Game.runtimeconfig.json
+/home/gta/Projects/csharp-course/Dice_Game/bin/Debug/net8.0/Dice_Game.dll
+/home/gta/Projects/csharp-course/Dice_Game/bin/Debug/net8.0/Dice_Game.pdb
+/home/gta/Projects/csharp-course/Dice_Game/obj/Debug/net8.0/Dice_Game.GeneratedMSBuildEditorConfig.editorconfig
+/home/gta/Projects/csharp-course/Dice_Game/obj/Debug/net8.0/Dice_Game.AssemblyInfoInputs.cache
+/home/gta/Projects/csharp-course/Dice_Game/obj/Debug/net8.0/Dice_Game.AssemblyInfo.cs
+/home/gta/Projects/csharp-course/Dice_Game/obj/Debug/net8.0/Dice_Game.csproj.CoreCompileInputs.cache
+/home/gta/Projects/csharp-course/Dice_Game/obj/Debug/net8.0/Dice_Game.dll
+/home/gta/Projects/csharp-course/Dice_Game/obj/Debug/net8.0/refint/Dice_Game.dll
+/home/gta/Projects/csharp-course/Dice_Game/obj/Debug/net8.0/Dice_Game.pdb
+/home/gta/Projects/csharp-course/Dice_Game/obj/Debug/net8.0/Dice_Game.genruntimeconfig.cache
+/home/gta/Projects/csharp-course/Dice_Game/obj/Debug/net8.0/ref/Dice_Game.dll
